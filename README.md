@@ -3,9 +3,7 @@
 Técnica em Informática para Internet | Desenvolvedora em formação
 
 Olá! Seja bem-vindo(a) ao meu GitHub! 💜
-
 Sou formada pela ETEC Adolpho Arruda Mello, onde concluí o Ensino Médio integrado ao curso técnico em Informática para Internet.
-
 Atualmente, estou no início da minha jornada na programação, aprendendo e desenvolvendo minhas habilidades na área de tecnologia. Meu objetivo é conquistar uma oportunidade de estágio para adquirir experiência e crescer profissionalmente.
 
 
